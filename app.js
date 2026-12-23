@@ -148,7 +148,7 @@ const scenarios = {
     ]
   }
 };
-let scenario = 'coach'; let step = -1;
+let scenario = 'service'; let step = -1;
 function setScenario(key) {
   scenario = key; step = -1;
   const data = scenarios[key];
@@ -171,7 +171,7 @@ function advance() {
   $('#demo-explanation').textContent=current.benefit;
 }
 document.querySelectorAll('[data-scenario]').forEach(btn=>{btn.addEventListener('click',()=>setScenario(btn.dataset.scenario));btn.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();const key=scenario==='coach'?'service':'coach';setScenario(key);$('#tab-'+key).focus()}})});
-$('#next-step').addEventListener('click',advance);$('#replay').addEventListener('click',()=>setScenario(scenario));setScenario('coach');
+$('#next-step').addEventListener('click',advance);$('#replay').addEventListener('click',()=>setScenario(scenario));setScenario('service');
 const money = new Intl.NumberFormat('en-CA',{style:'currency',currency:'CAD',maximumFractionDigits:0});
 function modelScenario(callsInput,clientsInput,profitInput){
  const calls=Math.min(30,Math.max(0,Math.floor(Number(callsInput)||0)));

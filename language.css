@@ -1,0 +1,5 @@
+.language-switch{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:.5rem;border:1px solid #a3a5b1;color:#f2edf2;font-size:.875rem;font-weight:600;text-decoration:none;line-height:1}
+.language-switch:hover{background:#3a252f;color:#fff}.delivery-note{padding:1rem;border-left:3px solid #e7acbb;background:#251c26;color:#e4dce6;font-size:1rem;line-height:1.7;margin:1.5rem 0}.delivery-note strong{color:#fff}
+html[lang=fr] .hero h1{font-size:clamp(2.8rem,5.7vw,6.8rem)}html[lang=fr] .button{white-space:normal;text-align:center}html[lang=fr] .hero-signature{max-width:290px}html[lang=fr] .scenario-tabs{flex-wrap:wrap}
+@media(max-width:900px){.header-right{gap:12px}.header-right .location{display:none}}
+@media(max-width:620px){.header-right .nav-cta{display:none}.header-right{margin-right:50px}.language-switch{min-width:44px}.hero .button{white-space:normal;text-align:center}html[lang=fr] .hero h1{font-size:clamp(2.3rem,8.6vw,3.3rem)}html[lang=fr] .chat-header small{font-size:.75rem}html[lang=fr] .workspace-brand small{line-height:1.5}.scenario-tabs button{white-space:normal}}
